@@ -1,0 +1,41 @@
+{
+  "created_at": "2026-06-21T16:37:28.759658",
+  "date": "2026-06-21",
+  "duration_minutes": 60,
+  "exercises": [
+    {
+      "duration_seconds": null,
+      "id": 1,
+      "name": "Push Ups",
+      "order": 0,
+      "reps": 15,
+      "sets": 3,
+      "weight_kg": null,
+      "workout_session_id": 1
+    },
+    {
+      "duration_seconds": 45,
+      "id": 2,
+      "name": "Plank",
+      "order": 1,
+      "reps": null,
+      "sets": 3,
+      "weight_kg": null,
+      "workout_session_id": 1
+    },
+    {
+      "duration_seconds": null,
+      "id": 3,
+      "name": "Chin Dips",
+      "order": 2,
+      "reps": 10,
+      "sets": 3,
+      "weight_kg": null,
+      "workout_session_id": 1
+    }
+  ],
+  "id": 1,
+  "notes": "Morning session",
+  "user_id": 1,
+  "workout_type": "strength"
+}

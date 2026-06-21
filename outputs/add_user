@@ -1,0 +1,80 @@
+{
+  "access_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc4MjA1OTE4OCwianRpIjoiN2YzMGU1OWItMTQ3Zi00OTlhLWE4YjAtOTRlMjhiMWE5NjQ3IiwidHlwZSI6ImFjY2VzcyIsInN1YiI6IjEiLCJuYmYiOjE3ODIwNTkxODgsImNzcmYiOiIzZTkxN2YwZi1hYWMzLTQ4ZDgtYjM5Yy0yMmFhZjY4N2FkZGQiLCJleHAiOjE3ODIwNjI3ODh9.s0iyzn4zEVR_327bDV0zB7xf2doTTVRdQiWKBCJkLUM",
+  "message": "user registered successfully",
+  "recommendation": {
+    "bmi": 18.0,
+    "bmi_note": "BMI suggests you're in the underweight range; consider pairing training with a calorie surplus.",
+    "disclaimer": "These suggestions are general guidance generated from the information you provided, not medical advice. Consult a healthcare professional before starting a new exercise program, especially if you have an existing health condition.",
+    "experience_level": "beginner",
+    "goal": "general_fitness",
+    "sample_session": {
+      "estimated_duration_minutes": 20,
+      "exercises": [
+        {
+          "duration_seconds": null,
+          "name": "Push-ups",
+          "order": 0,
+          "reps": 12,
+          "rest_seconds": 45,
+          "sets": 2
+        },
+        {
+          "duration_seconds": null,
+          "name": "Tricep Dips (chair)",
+          "order": 1,
+          "reps": 12,
+          "rest_seconds": 45,
+          "sets": 2
+        },
+        {
+          "duration_seconds": null,
+          "name": "Bodyweight Squats",
+          "order": 2,
+          "reps": 12,
+          "rest_seconds": 45,
+          "sets": 2
+        },
+        {
+          "duration_seconds": null,
+          "name": "Lunges",
+          "order": 3,
+          "reps": 12,
+          "rest_seconds": 45,
+          "sets": 2
+        },
+        {
+          "duration_seconds": null,
+          "name": "Glute Bridges",
+          "order": 4,
+          "reps": 12,
+          "rest_seconds": 45,
+          "sets": 2
+        }
+      ],
+      "workout_type": "mixed"
+    },
+    "weekly_plan": {
+      "session_focus": "Balanced mix of strength, cardio and core for overall fitness.",
+      "sessions_per_week": 3,
+      "suggested_workout_type": "mixed"
+    }
+  },
+  "refresh_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6ZmFsc2UsImlhdCI6MTc4MjA1OTE4OCwianRpIjoiYzkyYWMxMjctZDM3Yy00ZjNlLTlkYzQtYzg2YmI1MGIzZDc3IiwidHlwZSI6InJlZnJlc2giLCJzdWIiOiIxIiwibmJmIjoxNzgyMDU5MTg4LCJjc3JmIjoiOThmNGVkZmEtZDQ2Yy00NjMxLWEyNjctMTczN2RjNTcxYjYxIiwiZXhwIjoxNzg0NjUxMTg4fQ.qLuNaTEAo2t5u-GzNLANcIxASj561SAuQ0Ib9EJE4nU",
+  "user": {
+    "created_at": "2026-06-21T16:26:28.352491",
+    "email": "srinidhikv.cultfit@gmail.com",
+    "id": 1,
+    "profile": {
+      "age": 23,
+      "bmi": 18.0,
+      "equipment": [
+        "none"
+      ],
+      "experience_level": "beginner",
+      "goal": "general_fitness",
+      "height_cm": 175.0,
+      "weight_kg": 55.0
+    },
+    "username": "Srinidhi"
+  }
+}

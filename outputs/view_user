@@ -1,0 +1,17 @@
+{
+  "created_at": "2026-06-21T16:26:28.352491",
+  "email": "srinidhikv.cultfit@gmail.com",
+  "id": 1,
+  "profile": {
+    "age": 23,
+    "bmi": 18.0,
+    "equipment": [
+      "none"
+    ],
+    "experience_level": "beginner",
+    "goal": "general_fitness",
+    "height_cm": 175.0,
+    "weight_kg": 55.0
+  },
+  "username": "Srinidhi"
+}
